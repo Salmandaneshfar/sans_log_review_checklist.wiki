@@ -1,1 +1,1 @@
-Welcome to the sans_log_review_checklist wiki!
+This cheat sheet presents a checklist for reviewing critical logs when responding to a security incident. It can also be used for routine log review.
